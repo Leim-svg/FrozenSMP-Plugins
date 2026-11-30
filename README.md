@@ -1,5 +1,9 @@
-# Frozen Studio
+# Frozen Studio plugin downloads
 
-Official Frozen Studio plugin downloads are now on the [Frozen Studio repository](https://github.com/Leim-svg/Frozen-Studio). Get plugin `.jar` files from its [Releases page](https://github.com/Leim-svg/Frozen-Studio/releases).
+This repository points to the [Frozen Studio multi-plugin hub](https://github.com/Leim-svg/Frozen-Studio).
 
-No plugin builds are available yet.
+- [FrozenHomes 1.5.0](https://github.com/Leim-svg/Frozen-Studio/releases/download/v1.5.0/FrozenHomes.jar)
+- [FrozenRTP 1.0.0](https://github.com/Leim-svg/Frozen-Studio/releases/download/FrozenRTP-v1.0.0/FrozenRTP.jar)
+- FrozenTS is coming soon.
+
+Each release contains the download for that plugin.
